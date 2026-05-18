@@ -1,0 +1,18 @@
+# Build çıktıları
+
+# IDE
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Deploy config (kişisel modsDir yolu içerir)
+
+# Log dosyaları
+
+# NuGet paketleri
+packages/
+*.nupkg
+
+# Bannerlord oyun dosyaları (yanlışlıkla commit'i önle)
+F:/
